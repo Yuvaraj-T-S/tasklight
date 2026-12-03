@@ -182,8 +182,8 @@ export const TopBar: React.FC<TopBarProps> = ({
         <button
           type="button"
           onClick={onOpenQuietRitual}
-          aria-label="Alex profile"
-          title="Alex — Open Quiet Ritual"
+          aria-label="Yuvaraj profile"
+          title="Yuvaraj — Open Quiet Ritual"
           className="w-9 h-9 rounded-full bg-[#D0BCFF] dark:bg-[#D0BCFF] text-[#1D1631] flex items-center justify-center font-semibold text-xs ring-1 ring-black/5 dark:ring-white/10 hover:opacity-90 transition-opacity shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
         >
           <User className="w-4 h-4" />

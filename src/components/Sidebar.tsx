@@ -233,7 +233,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             A
           </span>
           <span className="text-[13.5px] font-medium text-slate-800 dark:text-slate-200 truncate">
-            Alex
+            Yuvaraj
           </span>
         </div>
 

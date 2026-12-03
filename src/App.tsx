@@ -542,7 +542,7 @@ export default function App() {
     ? 'Completed'
     : activeView === 'projects'
     ? 'Projects'
-    : 'Good evening, Alex';
+    : 'Good evening, Yuvaraj';
 
   return (
     <div className="min-h-screen flex bg-[#FAFAFC] dark:bg-[#0D0B12] text-slate-900 dark:text-[#F4F3F8] transition-colors duration-200">
